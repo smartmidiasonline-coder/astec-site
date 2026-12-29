@@ -1,0 +1,9 @@
+{
+  "ruido": "<path d=\"M4 9v6h4l5 4V5L8 9H4z\"/><path d=\"M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11\"/>",
+  "calor": "<path d=\"M14 14.8V4a2 2 0 1 0-4 0v10.8a4 4 0 1 0 4 0z\"/><path d=\"M12 9v7\"/>",
+  "vibracao": "<path d=\"M2 12h3l2-6 3 12 3-12 3 12 2-6h4\"/>",
+  "quimicos": "<path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3\"/><path d=\"M7.5 15h9\"/>",
+  "alerta": "<path d=\"M12 3 2 20h20L12 3z\"/><path d=\"M12 10v4M12 17h.01\"/>",
+  "energia": "<path d=\"M13 2 4 14h7l-1 8 9-12h-7l1-8z\"/>",
+  "justica": "<path d=\"M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7zM19 7l-3 7a3 3 0 0 0 6 0l-3-7zM8 21h8\"/>"
+}

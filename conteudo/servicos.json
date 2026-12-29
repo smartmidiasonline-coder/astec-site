@@ -1,0 +1,32 @@
+{
+  "servicos": [
+    {
+      "titulo": "Avaliação ocupacional de agentes ambientais",
+      "descricao": "Medição e análise de ruído, calor, vibração, gases, vapores e poeira no ambiente de trabalho."
+    },
+    {
+      "titulo": "Laudos periciais",
+      "descricao": "Laudos de insalubridade e periculosidade para processos judiciais e para as empresas."
+    },
+    {
+      "titulo": "Aposentadoria especial e acidentes",
+      "descricao": "Laudos de aposentadoria especial e de acidentes e doenças do trabalho, entre outros."
+    },
+    {
+      "titulo": "Documentos técnicos obrigatórios",
+      "descricao": "Elaboração de LTCAT, PGR, PCA, PCMAT e laudos de insalubridade e periculosidade, entre outros documentos exigidos por lei."
+    },
+    {
+      "titulo": "Pareceres técnicos",
+      "descricao": "Pareceres sobre segurança e saúde do trabalhador emitidos por profissionais especializados."
+    },
+    {
+      "titulo": "Auditorias",
+      "descricao": "Auditorias em segurança e saúde do trabalhador para identificar riscos e não conformidades."
+    },
+    {
+      "titulo": "Treinamentos",
+      "descricao": "Treinamentos em segurança e higiene ocupacional para equipes técnicas e empresas."
+    }
+  ]
+}

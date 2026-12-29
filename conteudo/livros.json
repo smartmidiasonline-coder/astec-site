@@ -1,0 +1,64 @@
+{
+  "livros": [
+    {
+      "titulo": "Manual Prático de Higiene Ocupacional e PGR",
+      "edicao": "12ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/aa3a603a71ef03c3349af545de352e5b/manual-pratico-de-higiene-ocupacional-e-pgr---12a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-manual-pratico-de-higiene-ocupacional-e-pgr/"
+    },
+    {
+      "titulo": "Insalubridade e Periculosidade",
+      "edicao": "",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/c50e804fc57402d6c6a2a636615943cf/insalubridade---capa-frente.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-insalubridade-e-periculosidade/"
+    },
+    {
+      "titulo": "Prova Pericial em Segurança e Higiene Ocupacional",
+      "edicao": "5ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/f32d62f2093993aa4a86cd7de38d1def/prova-pericial-5a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-prova-pericial-em-seguranca-e-higiene-ocupacional/"
+    },
+    {
+      "titulo": "Ruído",
+      "edicao": "13ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/b4306495b523b9cde244163f95b68759/ruido---13a-edicao.jpg",
+      "link": ""
+    },
+    {
+      "titulo": "Manual Prático de Avaliação e Controle de Calor",
+      "edicao": "10ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/4dae8c33ecaadaf623831a4ee9b7b18f/calor---10a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-manual-pratico-de-avaliacao-e-controle-de-calor/"
+    },
+    {
+      "titulo": "Manual Prático de Avaliação e Controle de Vibração",
+      "edicao": "7ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/58ee17847198e4cbc7476c7cad3682e6/vibracao---7a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-manual-pratico-de-avaliacao-e-controle-de-vibracao/"
+    },
+    {
+      "titulo": "Manual Prático de Avaliação e Controle de Poeira",
+      "edicao": "11ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/1cf18760cd327d061696d8179df90bce/poeira---11a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-manual-pratico-de-avaliacao-e-controle-de-poeira/"
+    },
+    {
+      "titulo": "Manual Prático de Avaliação e Controle de Gases e Vapores",
+      "edicao": "9ª edição",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/afa5a4099cdf3b0bec23a3506f027694/gases-e-vapores---9a-edicao.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-manual-pratico-de-avaliacao-e-controle-de-gases-e-vapores/"
+    },
+    {
+      "titulo": "Aposentadoria",
+      "edicao": "",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/367402fae33ffae1bfbc5c86efaeef9f/aposentadoria-capa-frente.jpg",
+      "link": ""
+    },
+    {
+      "titulo": "Curso Básico de Segurança e Higiene Ocupacional",
+      "edicao": "",
+      "capa": "https://astecconsultoria.com.br/ws/media-library/ae8e8ec5a120aaeb550a0586ec7a3a6f/curso-basico.jpg",
+      "link": "https://livrariatuffi.lojavirtualnuvem.com.br/produtos/livro-curso-basico-de-seguranca-e-higiene-ocupacional/"
+    }
+  ]
+}

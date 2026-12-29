@@ -1,0 +1,142 @@
+# Painel da ASTEC. O bloco "backend" é trocado pelo que o DecapBridge gerar (ver LEIA-ME.md, passo 4).
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true # só vale em localhost, para testes
+locale: pt
+media_folder: public/uploads
+public_folder: /uploads
+logo_url: ../img/logo-azul.png
+site_url: https://smartmidiasonline-coder.github.io/astec-site
+show_preview_links: false
+slug: { encoding: ascii, clean_accents: true }
+
+collections:
+  - name: conteudo
+    label: Conteúdo do site
+    editor: { preview: false }
+    files:
+      - name: turmas
+        label: "Próximas turmas"
+        file: conteudo/turmas.json
+        fields:
+          - name: turmas
+            label: Turmas
+            label_singular: turma
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.nome}}"
+            hint: "Depois da data, a turma some do site sozinha."
+            fields:
+              - { name: nome, label: Nome do curso, widget: string }
+              - { name: data, label: Data, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD" }
+              - { name: horario, label: Horário, widget: string, required: false, hint: "Ex.: das 8h às 17h" }
+              - { name: local, label: Local, widget: string, required: false, hint: "Ex.: Belo Horizonte, ou Online ao vivo" }
+              - { name: descricao, label: Mais informações, widget: text, required: false }
+              - { name: link, label: Link de inscrição, widget: string, required: false, hint: "Se ficar vazio, o botão leva para a página de contato." }
+      - name: cursos_ead
+        label: "Cursos EAD"
+        file: conteudo/cursos-ead.json
+        fields:
+          - name: cursos
+            label: Cursos
+            label_singular: curso
+            widget: list
+            collapsed: true
+            summary: "{{fields.nome}}"
+            fields:
+              - { name: nome, label: Nome do curso, widget: string, hint: "Ex.: Ruído" }
+              - { name: chamada, label: Texto pequeno acima do nome, widget: string, required: false, default: "Curso online de" }
+              - { name: carga, label: Carga horária, widget: string, required: false, hint: "Ex.: 4 horas" }
+              - { name: instrutor, label: Instrutor, widget: string, required: false, default: Tuffi Messias Saliba }
+              - { name: link, label: Link da Hotmart, widget: string, pattern: ["^https?://.+", "Cole o link completo, começando com https://"] }
+              - name: icone
+                label: Desenho do card
+                widget: select
+                default: alerta
+                options:
+                  - { label: Som (ruído), value: ruido }
+                  - { label: Termômetro (calor), value: calor }
+                  - { label: Onda (vibração), value: vibracao }
+                  - { label: Frasco (químicos e higiene), value: quimicos }
+                  - { label: Triângulo de alerta, value: alerta }
+                  - { label: Raio (periculosidade), value: energia }
+                  - { label: Balança (perícia), value: justica }
+      - name: livros
+        label: "Livros"
+        file: conteudo/livros.json
+        fields:
+          - name: livros
+            label: Livros
+            label_singular: livro
+            widget: list
+            collapsed: true
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: edicao, label: Edição, widget: string, required: false, hint: "Ex.: 12ª edição" }
+              - { name: capa, label: Foto da capa, widget: image }
+              - { name: link, label: Link para comprar, widget: string, required: false, hint: "Se ficar vazio, aparece “Consulte disponibilidade”." }
+      - name: artigos
+        label: "Artigos técnicos"
+        file: conteudo/artigos.json
+        fields: &documentos
+          - name: itens
+            label: Documentos
+            label_singular: documento
+            widget: list
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: arquivo, label: Arquivo (PDF ou Word), widget: file }
+      - name: legislacao
+        label: "Legislação"
+        file: conteudo/legislacao.json
+        fields: *documentos
+      - name: jurisprudencia
+        label: "Jurisprudência"
+        file: conteudo/jurisprudencia.json
+        fields: *documentos
+      - name: servicos
+        label: "Serviços"
+        file: conteudo/servicos.json
+        fields:
+          - name: servicos
+            label: Serviços
+            label_singular: serviço
+            widget: list
+            collapsed: true
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: Nome do serviço, widget: string }
+              - { name: descricao, label: Descrição, widget: text }
+      - name: inicio
+        label: "Topo da página inicial"
+        file: conteudo/inicio.json
+        fields:
+          - { name: titulo, label: Título principal, widget: string }
+          - { name: texto, label: Texto de apoio, widget: text }
+          - { name: foto, label: Foto, widget: image }
+      - name: sobre
+        label: "Quem somos"
+        file: conteudo/sobre.json
+        fields:
+          - { name: titulo, label: Título, widget: string }
+          - { name: empresa, label: Texto sobre a ASTEC, widget: text }
+          - { name: tuffi, label: Texto sobre o Tuffi, widget: text }
+          - { name: foto, label: Foto, widget: image }
+          - { name: destaques, label: Destaques, label_singular: destaque, widget: list, field: { name: item, label: Destaque, widget: string } }
+      - name: contato
+        label: "Telefones, endereço e horário"
+        file: conteudo/contato.json
+        fields:
+          - { name: telefone1, label: Telefone 1, widget: string, pattern: ["^\\(\\d{2}\\) \\d{4,5}-\\d{4}$", "Escreva assim: (31) 3351-1317"] }
+          - { name: telefone2, label: Telefone 2, widget: string, pattern: ["^\\(\\d{2}\\) \\d{4,5}-\\d{4}$", "Escreva assim: (31) 3041-4547"] }
+          - { name: whatsapp, label: WhatsApp, widget: string, pattern: ["^\\(\\d{2}\\) \\d{4,5}-\\d{4}$", "Escreva assim: (31) 98368-3591"] }
+          - { name: email, label: E-mail que aparece no site, widget: string, pattern: ["^[^@\\s'\"]+@[^@\\s'\"]+\\.[a-z]+$", "Confira o e-mail"] }
+          - { name: endereco, label: Endereço, widget: string }
+          - { name: horario, label: Horário de atendimento, widget: string }

@@ -1,0 +1,60 @@
+{
+  "cursos": [
+    {
+      "nome": "Ruído",
+      "chamada": "Avaliação ocupacional de",
+      "carga": "4 horas",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/F98903978P?dp=1",
+      "icone": "ruido"
+    },
+    {
+      "nome": "Calor",
+      "chamada": "Avaliação ocupacional de",
+      "carga": "4 horas",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/J99035072B?dp=1",
+      "icone": "calor"
+    },
+    {
+      "nome": "Vibração",
+      "chamada": "Avaliação ocupacional de",
+      "carga": "",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/O99115749E?dp=1",
+      "icone": "vibracao"
+    },
+    {
+      "nome": "Higiene Ocupacional",
+      "chamada": "Curso online de",
+      "carga": "",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/D98970291Q?dp=1",
+      "icone": "quimicos"
+    },
+    {
+      "nome": "Insalubridade",
+      "chamada": "Curso online de",
+      "carga": "",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/L99031932R?dp=1",
+      "icone": "alerta"
+    },
+    {
+      "nome": "Periculosidade",
+      "chamada": "Curso online de",
+      "carga": "",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/D99158473K?dp=1",
+      "icone": "energia"
+    },
+    {
+      "nome": "Prova Pericial",
+      "chamada": "Curso online de",
+      "carga": "",
+      "instrutor": "Tuffi Messias Saliba",
+      "link": "https://go.hotmart.com/K99114340A?dp=1",
+      "icone": "justica"
+    }
+  ]
+}

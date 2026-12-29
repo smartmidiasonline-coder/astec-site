@@ -1,0 +1,12 @@
+{
+  "name": "astec-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "importar-midia": "node scripts/importar-midia.mjs",
+    "painel": "npm run build && npx decap-server"
+  },
+  "dependencies": { "decap-cms": "3.20.0" },
+  "devDependencies": { "decap-server": "^3.0.0" }
+}
