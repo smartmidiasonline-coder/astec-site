@@ -2,23 +2,23 @@
   "itens": [
     {
       "titulo": "Decreto 3.048/99 – Aposentadoria especial",
-      "arquivo": "https://astecconsultoria.com.br/ws/media-library/bef3c798d663484fb8dd36cc71b83a1e/decreto3048-aposentadoria-especial.pdf"
+      "arquivo": "/uploads/decreto3048-aposentadoria-especial.pdf"
     },
     {
       "titulo": "Instrução Normativa nº 128/22 (atualizada)",
-      "arquivo": "https://astecconsultoria.com.br/ws/media-library/47c260700d0a487bb9d172d42e4c4058/in128---atualizada.pdf"
+      "arquivo": "/uploads/in128-atualizada.pdf"
     },
     {
       "titulo": "Novo formulário do PPP",
-      "arquivo": "https://astecconsultoria.com.br/ws/media-library/191dcdd9bfb544ffaf9c89e9a4cd4031/novo-formulario-ppp---legislacao.docx"
+      "arquivo": "/uploads/novo-formulario-ppp-legislacao.docx"
     },
     {
       "titulo": "NR 09 – Anexo 03",
-      "arquivo": "https://astecconsultoria.com.br/ws/media-library/1de1c71c513641a58d88b2268bb5210d/nr-09-anexo-03.pdf"
+      "arquivo": "/uploads/nr-09-anexo-03.pdf"
     },
     {
       "titulo": "NR 15 – Anexo 03",
-      "arquivo": "https://astecconsultoria.com.br/ws/media-library/10d6a845b0e242c9a75cc6f5f29c8de6/nr-15-anexo-03.pdf"
+      "arquivo": "/uploads/nr-15-anexo-03.pdf"
     }
   ]
 }
