@@ -205,3 +205,10 @@ form.f{display:grid;gap:14px}
 .turma{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
 .turma .tx{flex:1}.turma h3{color:var(--navy)}.turma p{margin:4px 0 0;color:var(--mute);font-size:15.5px}
 @media(max-width:640px){.turma{flex-wrap:wrap}.turma .btn{width:100%}}
+
+/* menu inteiro e números do topo sem encostar */
+.hdr .wrap{max-width:1360px;padding:0 24px}
+.brand,.nav a{flex:none}
+.hfacts{grid-template-columns:repeat(3,auto);justify-content:space-between}
+.hfacts b{font-size:clamp(17px,1.3vw,20px)}
+@media(max-width:560px){.hfacts{grid-template-columns:1fr}}
